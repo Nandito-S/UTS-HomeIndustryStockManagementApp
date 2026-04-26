@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_light_primary">#0288D1</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#E1F5FE</color>
+    <color name="md_theme_light_onPrimaryContainer">#01579B</color>
+    <color name="md_theme_light_secondary">#4FC3F7</color>
+    <color name="md_theme_light_background">#F7FBFC</color>
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="danger_red">#FF5252</color>
+    <color name="warning_yellow">#FFCA28</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="md_theme_light_purple">#9C27B0</color>
+    <color name="md_theme_light_purpleContainer">#F3E5F5</color>
+    <color name="md_theme_light_orange">#FF9800</color>
+    <color name="md_theme_light_orangeContainer">#FFF3E0</color>
+    <color name="sky_blue_dark">#0277BD</color>
+    <color name="sky_blue_light">#E1F5FE</color>
+</resources>
